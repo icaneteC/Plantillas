@@ -1,0 +1,13 @@
+{
+  "name": "Pabellón Lunes · Sótero",
+  "short_name": "Pabellón",
+  "start_url": "./?abrir=1",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#0B3A63",
+  "theme_color": "#0B3A63",
+  "icons": [
+    { "src": "icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

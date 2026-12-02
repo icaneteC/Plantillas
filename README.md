@@ -21,3 +21,9 @@ No se guarda ni se envía ningún dato del paciente: todo ocurre en el navegador
 - **Lugar de atención:** UC CHRISTUS, Hospital Sótero del Río u "Otro lugar", donde se escribe el nombre de la institución y opcionalmente se sube un logo. La elección también se recuerda en el navegador.
 - Firma: a mano sobre la línea, después de imprimir.
 - Elementos de la plantilla: arreglo `ELEMENTS` en `index.html`.
+
+## Pabellón Lunes (pabellon-lunes/)
+
+Página de acceso con ícono para la app de lista de espera quirúrgica del pabellón de los lunes (Sótero del Río).
+La app en sí corre en Google Apps Script y exige cuenta de Google autorizada; esta carpeta solo contiene el ícono,
+el manifiesto y una página que redirige a la app cuando se abre desde la pantalla de inicio (`?abrir=1`). No contiene datos de pacientes.
